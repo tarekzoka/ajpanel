@@ -2324,7 +2324,7 @@ exit 0 </item>
 <item 
             name="mizou1984store"
             icon="/media/hdd/AJPanel_Backup/icons/pa-2.png"
-            ask="Install mizou1984store?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/mizou1984store/refs/heads/main/IPK-DB.sh -O - | /bin/sh</item>
+            ask="Install mizou1984store?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/mizouh1984/E2Store/refs/heads/main/installer.sh -O - | /bin/sh</item>
 
 			
 <item 
@@ -2422,9 +2422,9 @@ exit 0 </item>
             ask="Install tvPanel?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/Belfagor2005/tvPanel/main/installer.sh -O - | /bin/sh</item>
 
 <item 
-            name="SkyBlueStore-on"
+            name="skyblue1"
             icon="/media/hdd/AJPanel_Backup/icons/pa-2.png"
-            ask="Install SkyBlueStore?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/SkyBlueStore/refs/heads/main/install-skybluestore.sh -O - | /bin/sh</item>
+            ask="Install skyblue1?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/SkyBlueStore/refs/heads/main/skyblue1.sh -O - | /bin/sh</item>
 
 
 
@@ -2601,6 +2601,11 @@ init 3</item>
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install free-iptv-audio ?">wget -q "--no-check-certificate" https://gitlab.com/hanfy1971/free-iptv-audio/-/raw/main/FREE-fiptv.sh -O - | /bin/sh</item>
 
+
+<item 
+            name="radio-all-arbic"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install free-iptv-audio ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/radio-all-arbic-country/IPK-DB.sh -O - | /bin/sh</item>
 
 
 <item 
