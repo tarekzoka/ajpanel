@@ -482,6 +482,16 @@
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install GlobalTranslate_Ultra?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/GlobalTranslate_Ultra/refs/heads/main/GlobalTU_7.1.sh -O - | /bin/sh</item>
 
+<item 
+            name="AISubtitles"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install AISubtitles?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/AISubtitles/IPK-DB.sh -O - | /bin/sh</item>
+
+<item 
+            name="AdenChManager"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install AdenChManager?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/AdenChManager/IPK-DB.sh -O - | /bin/sh</item>
+			
 
 <item 
             name="furybiss"
