@@ -33,6 +33,14 @@
             name="copper-fhd_2.3"
             icon="/media/hdd/AJPanel_Backup/icons/atv.png"
             ask="Install copper-fhd?">wget -q "--no-check-certificate" https://gitlab.com/hanfy1971/skins/-/raw/main/atv/copper-fhd_2.3.sh -O - | /bin/sh</item>
+			
+			
+			<item 
+            name="THAMER7"
+            icon="/media/hdd/AJPanel_Backup/icons/atv.png"
+            ask="Install THAMER7?">wget -q --no-check-certificate https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/main/installer.sh -O - | /bin/sh</item>
+			
+			
 <item 
             name="Fury-FHD-v.6..."
             icon="/media/hdd/AJPanel_Backup/icons/atv.png"
