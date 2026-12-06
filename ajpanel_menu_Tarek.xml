@@ -28,7 +28,14 @@
         title2_fg="#FCFCFC"
         title2_bg="#000000"
         width="1950"
-        height="1080">
+        height="1080">		
+	<item 
+            name="aglare-9"
+            icon="/media/hdd/AJPanel_Backup/icons/atv.png"
+            ask="Install aglare-9?">wget -qO - https://raw.githubusercontent.com/popking159/aglare/main/myinstaller.sh | /bin/sh</item>	
+
+		
+		
 <item 
             name="copper-fhd_2.3"
             icon="/media/hdd/AJPanel_Backup/icons/atv.png"
