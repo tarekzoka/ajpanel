@@ -2593,6 +2593,12 @@ init 3</item>
             name="Sat-family_Audios"
             icon="/media/hdd/AJPanel_Backup/icons/mos.png"
             ask="Install Sat-family_Audios ?">wget -q "--no-check-certificate" https://gitlab.com/hanfy1971/ipaudio-old-py/-/raw/main/Sat-family_Audios.sh -O - | /bin/sh</item>
+			
+<item
+            name="AudioPulse"
+            icon="/media/hdd/AJPanel_Backup/icons/mos.png"
+            ask="Install AudioPulse ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/refs/heads/main/installer_AudioPulse.sh -O - | /bin/sh</item>
+			
 
 <item
             name="asound-libasound"
