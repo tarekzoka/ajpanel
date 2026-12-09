@@ -33,8 +33,12 @@
             name="aglare-9"
             icon="/media/hdd/AJPanel_Backup/icons/atv.png"
             ask="Install aglare-9?">wget -qO - https://raw.githubusercontent.com/popking159/aglare/main/myinstaller.sh | /bin/sh</item>	
-
-		
+			
+	<item 
+            name="ThamerNavyBlue"
+            icon="/media/hdd/AJPanel_Backup/icons/atv.png"
+            ask="Install ThamerNavyBlue?">wget -q --no-check-certificate https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/main/installer_ThamerNavyBlue.sh -O - | /bin/sh</item>			
+			
 		
 <item 
             name="copper-fhd_2.3"
@@ -2351,6 +2355,11 @@ exit 0 </item>
             icon="/media/hdd/AJPanel_Backup/icons/pa-2.png"
             ask="Install mizou1984store?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/mizouh1984/E2Store/refs/heads/main/installer.sh -O - | /bin/sh</item>
 
+			<item 
+            name="Arian7s-panels"
+            icon="/media/hdd/AJPanel_Backup/icons/pa-2.png"
+            ask="Install Arian7s-panels?">wget -q --no-check-certificate https://raw.githubusercontent.com/Arian7s/AddonsDownloader/refs/heads/main/installer.sh -O - | /bin/sh</item>
+			
 			
 <item 
             name="EMAILPANEL"
@@ -2595,7 +2604,7 @@ init 3</item>
             ask="Install Sat-family_Audios ?">wget -q "--no-check-certificate" https://gitlab.com/hanfy1971/ipaudio-old-py/-/raw/main/Sat-family_Audios.sh -O - | /bin/sh</item>
 			
 <item
-            name="AudioPulse"
+            name="AudioPulse-ثامر"
             icon="/media/hdd/AJPanel_Backup/icons/mos.png"
             ask="Install AudioPulse ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/refs/heads/main/installer_AudioPulse.sh -O - | /bin/sh</item>
 			
@@ -2724,6 +2733,13 @@ https://raw.githubusercontent.com/tarekzoka/GT-IPTV-PlayerPro/refs/heads/main/GT
             name="Akwam"
             icon="/media/hdd/AJPanel_Backup/icons/vav.png"
             ask="Install Akwam ?">wget -q "--no-check-certificate" https://gitlab.com/hanfy1971/plugin/-/raw/main/Akwam/Akwam.sh -O - | /bin/sh</item>
+			
+	<item 
+            name="SkyBlueMusic"
+            icon="/media/hdd/AJPanel_Backup/icons/vav.png"
+            ask="Install SkyBlueMusic ?">wget -O /tmp/sb-install.sh "https://gitlab.com/hanfy1971/plugin/-/raw/main/SkyBlueMusic/tar-gizp.sh?ref_type=heads</item>		
+			
+
 
 <item 
             name="MyStreamer"
