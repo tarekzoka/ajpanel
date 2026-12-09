@@ -495,6 +495,12 @@
             name="AdvancedBootLogoSwapper"
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install AdvancedBootLogoSwapper ?">wget -q "--no-check-certificate" wget https://raw.githubusercontent.com/popking159/abls/main/installer.sh -O - | /bin/sh</item>
+			
+			<item 
+            name="epg-pro-mizouh1984"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install epg-pro-mizouh1984 ?">wget -q "--no-check-certificate" wget https://raw.githubusercontent.com/mizouh1984/epg-pro-mizouh1984/main/installer.sh -O - | /bin/sh</item>
+			
 
 <item 
             name="GlobalTranslate_Ultra"
