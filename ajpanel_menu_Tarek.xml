@@ -501,7 +501,11 @@
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install epg-pro-mizouh1984 ?">wget -q "--no-check-certificate" wget https://raw.githubusercontent.com/mizouh1984/epg-pro-mizouh1984/main/installer.sh -O - | /bin/sh</item>
 			
-
+			<item 
+            name="tarjimli"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install tarjimli ?">wget -q --no-check-certificate" https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/main/tarjimli/installer.sh -O - | /bin/sh -O - | /bin/sh</item>
+						
 <item 
             name="GlobalTranslate_Ultra"
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
@@ -2705,6 +2709,15 @@ init 3</item>
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install TiviMateE2 ?">wget -q "--no-check-certificate" 
 https://raw.githubusercontent.com/tarekzoka/TiviMateE2/refs/heads/main/install.sh -O - | /bin/sh</item>
+
+
+
+<item 
+            name="THAMER-PANEL-IPK"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install THAMER-PANEL ?">wget -q "--no-check-certificate" 
+https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-IPK-DB.sh -O - | /bin/sh</item>
+
 
 <item 
             name="GT-IPTV-PlayerPro"
