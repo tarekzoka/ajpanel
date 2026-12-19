@@ -2355,7 +2355,12 @@ exit 0 </item>
             name="ENIGMA-PLAY-TAREK"
             icon="/media/hdd/AJPanel_Backup/icons/pa-2.png"
             ask="Install ENIGMA-PLAY ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/EnigmaPlay-Repo/refs/heads/main/EnigmaPlay.sh -O - | /bin/sh</item>
-
+			
+<item 
+            name="THAMER-PANEL-IPK"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install THAMER-PANEL ?">wget -q "--no-check-certificate" 
+https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-IPK-DB.sh -O - | /bin/sh</item>
 <item 
             name="MagicPanelMax"
             icon="/media/hdd/AJPanel_Backup/icons/pa-2.png"
@@ -2832,9 +2837,47 @@ https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-
             icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
             ask="Install EPG-Pro-mizouh ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/EPG-Pro-mizouh/refs/heads/main/IPK-DB.sh -O - | /bin/sh</item>
 <item 
+            name="THAMER-lexus"
+            icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
+            ask="Install THAMER-lexus ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-TOOLSE/THAMER-lexus.sh -O - | /bin/sh</item>
+
+
+
+<item 
+            name="THAMER-mychannel"
+            icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
+            ask="Install THAMER-mychannel ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-TOOLSE/THAMER-mychannel.sh -O - | /bin/sh</item>
+
+<item 
+            name="THAMER-skin-navyblue"
+            icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
+            ask="Install THAMER-skin-navyblue ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-TOOLSE/THAMER-navyblue.sh -O - | /bin/sh</item>
+
+<item 
+            name="THAMER-rzen"
+            icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
+            ask="Install THAMER-rzen ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-TOOLSE/THAMER-rzen.sh -O - | /bin/sh</item>
+
+<item 
             name="SkyBlueMusic"
             icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
-            ask="Install SkyBlueMusic ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/SkyBlueMusic/refs/heads/main/SkyBlueMusic.sh -O - | /bin/sh</item>			
+            ask="Install SkyBlueMusic ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-TOOLSE/THAMER-smarttranslator.sh -O - | /bin/sh</item>
+
+		<item 
+            name="smarttranslator"
+            icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
+            ask="Install smarttranslator ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/SkyBlueMusic/refs/heads/main/SkyBlueMusic.sh -O - | /bin/sh</item>
+
+<item 
+            name="THAMER-skin-thamer7"
+            icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
+            ask="Install SkyBlueMusic ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-TOOLSE/THAMER-thamer7.sh -O - | /bin/sh</item>
+
+<item 
+            name="THAMER-urplayer"
+            icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
+            ask="Install THAMER-urplayer ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-TOOLSE/THAMER-urplayer.sh -O - | /bin/sh</item>
+			
 
                  </submenu>
     </ajp_menu>
