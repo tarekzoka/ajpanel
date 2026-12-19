@@ -264,6 +264,12 @@
             name="feed-tarek"
          icon="/media/hdd/AJPanel_Backup/icons/FEED.png"
             ask="Install update-feed-tarek ?">wget https://raw.githubusercontent.com/tarekzoka/settingsz/main/tarekfeed.sh -O - | /bin/sh</item>
+			
+			<item
+            name="khaled_feed"
+         icon="/media/hdd/AJPanel_Backup/icons/FEED.png"
+            ask="Install khaled_feed ?">wget https://raw.githubusercontent.com/KhaledAli65/plugins/refs/heads/main/build_khaled_feed.sh -O - | /bin/sh</item>
+						
 
 <item name="update-dependencies" info="Download correction ipk" icon="/media/hdd/AJPanel_Backup/icons/dp.png" ask="yes">wget -q "--no-check-certificate" https://gitlab.com/eliesat/scripts/-/raw/main/all/_update-dependencies.sh -O - | /bin/sh</item>
 <item name="update-dependencies1" info="Download correction ipk" icon="/media/hdd/AJPanel_Backup/icons/dp.png" ask="yes">wget -q "--no-check-certificate" https://gitlab.com/eliesat/scripts/-/raw/main/all/_update-dependencies1.sh -O - | /bin/sh</item>
@@ -486,6 +492,11 @@
             name="ipaudi-8.11"
             icon="/media/hdd/AJPanel_Backup/icons/IpAudioPro.png"
             ask="Install ipaudio-8.11?">wget -q "--no-check-certificate" https://gitlab.com/hanfy1971/plugin/-/raw/main/%20IPaudiopro/IPaudioPro-mnasr.sh -O - | /bin/sh</item>
+			
+			<item
+            name="THAMER-audiopulse"
+            icon="/media/hdd/AJPanel_Backup/icons/mos.png"
+            ask="Install THAMER-audiopulse ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-audiopulse/refs/heads/main/THAMER-IPK-DB.sh -O - | /bin/sh</item>
 <item 
             name="IPAudioPlus-Releases"
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
@@ -2616,7 +2627,7 @@ init 3</item>
 <item
             name="AudioPulse-ثامر"
             icon="/media/hdd/AJPanel_Backup/icons/mos.png"
-            ask="Install AudioPulse ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/thamerrahem7-cyber/THAMER7/refs/heads/main/installer_AudioPulse.sh -O - | /bin/sh</item>
+            ask="Install AudioPulse ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-audiopulse/refs/heads/main/THAMER-IPK-DB.sh -O - | /bin/sh</item>
 			
 
 <item
@@ -2673,9 +2684,6 @@ init 3</item>
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install IPAudioPro ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/IPAudioPro/refs/heads/main/IPAudioPro.sh -O - | /bin/sh</item>
 
-
-
-
 <item
             name="asound-libasound-tar"
          icon="/media/hdd/AJPanel_Backup/icons/mos.png"
@@ -2709,14 +2717,6 @@ init 3</item>
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install TiviMateE2 ?">wget -q "--no-check-certificate" 
 https://raw.githubusercontent.com/tarekzoka/TiviMateE2/refs/heads/main/install.sh -O - | /bin/sh</item>
-
-
-
-<item 
-            name="THAMER-PANEL-IPK"
-            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
-            ask="Install THAMER-PANEL ?">wget -q "--no-check-certificate" 
-https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-IPK-DB.sh -O - | /bin/sh</item>
 
 
 <item 
@@ -2795,11 +2795,46 @@ https://raw.githubusercontent.com/tarekzoka/GT-IPTV-PlayerPro/refs/heads/main/GT
             ask="Install myhits ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/popking159/myhits/refs/heads/main/myinstaller.sh -O - | /bin/sh</item>
 
 
+<item
+            name="asound-libasound-tar"
+         icon="/media/hdd/AJPanel_Backup/icons/mos.png"
+            ask="Install asound-libasound ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarekzoka/ipaudio/main/asound-libasound2.sh -O - | /bin/sh</item>
+</submenu>
+#########################################
+##############THAMER-TOOLES-PANEL##############
+<submenu
+        title="THAMER-TOOLES-PANEL"
+        info="Download And Install THAMER-TOOLES-PANEL"
+        icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
+        mode="grid_8x4"
+        shade="yes"
+        font_size="15"
+        title_bg="#11332233"
+        num_fg="#FCFCFC"
+        num_bg="#000000"
+        title1_fg="#FCFCFC"
+        title1_bg="#000000"
+        title2_fg="#FCFCFC"
+        title2_bg="#000000"
+        width="1900"
+        height="1080">
 <item 
-            name="new-multistalker-pro"
-            icon="/media/hdd/AJPanel_Backup/icons/mpro.png"
-            ask="Install multistalker-pro ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarekzoka/multistalker-pro/main/multistalker-pro.sh -O - | /bin/sh</item>
-
+            name="THAMER-PANEL-IPK"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install THAMER-PANEL ?">wget -q "--no-check-certificate" 
+https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-IPK-DB.sh -O - | /bin/sh</item>
+			<item
+            name="AudioPulse-ثامر"
+            icon="/media/hdd/AJPanel_Backup/icons/mos.png"
+            ask="Install AudioPulse ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-audiopulse/refs/heads/main/THAMER-IPK-DB.sh -O - | /bin/sh</item>
+<item 
+            name="EPG-Pro-mizouh"
+            icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
+            ask="Install EPG-Pro-mizouh ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/EPG-Pro-mizouh/refs/heads/main/IPK-DB.sh -O - | /bin/sh</item>
+<item 
+            name="SkyBlueMusic"
+            icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
+            ask="Install SkyBlueMusic ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/SkyBlueMusic/refs/heads/main/SkyBlueMusic.sh -O - | /bin/sh</item>			
 
                  </submenu>
     </ajp_menu>
