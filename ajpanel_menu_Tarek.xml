@@ -2421,6 +2421,12 @@ https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-
             name="FreePanelDMOS"
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install FreePanelDMOS ?">wget -q "--no-check-certificate" https://gitlab.com/hanfy1971/plugin/-/raw/main/FreePanelDMOS/FreePanelDMOS.sh -O - | /bin/sh</item>
+<item 
+            name="os-FreePanelDMOS"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install FreePanelDMOS ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/FreePanelDMOS./refs/heads/main/install.sh -O - | /bin/sh</item>			
+			
+			
 
 <item
             name="TAREK-STORE"
@@ -2877,6 +2883,11 @@ https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-
             name="THAMER-urplayer"
             icon="/media/hdd/AJPanel_Backup/icons/2586683.png"
             ask="Install THAMER-urplayer ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-TOOLSE/THAMER-urplayer.sh -O - | /bin/sh</item>
+			<item 
+            name="UltraAudio"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install UltraAudio ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/UltraAudio/refs/heads/main/install.sh -O - | /bin/sh</item>
+
 			
 
                  </submenu>
