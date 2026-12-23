@@ -56,6 +56,11 @@
             name="Fury-FHD-v.6..."
             icon="/media/hdd/AJPanel_Backup/icons/atv.png"
             ask="Install Fury-FHD-V3/Fury ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/islam-2412/IPKS/refs/heads/main/fury/installer.sh -O - | /bin/sh</item>
+	<item 
+            name="YASSIN7"
+            icon="/media/hdd/AJPanel_Backup/icons/atv.png"
+            ask="Install YASSIN7 ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/islam-2412/YASSIN7/refs/heads/main/fury/installer.sh -O - | /bin/sh -O - | /bin/sh</item>		
+			
 
 <item 
             name="FURY-HD-V5.9"
@@ -1059,7 +1064,7 @@
 
 
 
-<item name="worldcam-6.3" ask="yes" icon="/media/hdd/AJPanel_Backup/icons/wor.png">wget -q "--no-check-certificate" https://raw.githubusercontent.com/m4dhouse/Wireguard-Vpn/refs/heads/python-3.12/WireGuard.sh -O - | /bin/sh</item>
+<item name="worldcam-8.1" ask="yes" icon="/media/hdd/AJPanel_Backup/icons/wor.png">wget -q "--no-check-certificate"https://raw.githubusercontent.com/OwnerPlugins/WorldCam/refs/heads/main/installer.sh -O - | /bin/sh</item>
 
 
 <item 
@@ -1502,7 +1507,7 @@ exit 0 </item>
             icon="/media/hdd/AJPanel_Backup/icons/FEED2.png"
             ask="Install SysCC ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarekzoka/plugin-os/main/SysCC.sh -O - | /bin/sh</item>
 
-<item name="worldcam-os" ask="yes" icon="/media/hdd/AJPanel_Backup/icons/wor.png">wget -q "--no-check-certificate" https://gitlab.com/hanfy1971/plugin/-/raw/main/worldcam/worldcam-v-4.2.5.sh -O - | /bin/sh</item>
+<item name="worldcam-os" ask="yes" icon="/media/hdd/AJPanel_Backup/icons/wor.png">wget -q "--no-check-certificate" https://raw.githubusercontent.com/OwnerPlugins/WorldCam/refs/heads/main/installer.sh -O - | /bin/sh</item>
 <item
             name="remove-dreamarabia"
             icon="/media/hdd/AJPanel_Backup/icons/remove-dreamarabia.png"
@@ -2357,10 +2362,9 @@ exit 0 </item>
             ask="Install ENIGMA-PLAY ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/EnigmaPlay-Repo/refs/heads/main/EnigmaPlay.sh -O - | /bin/sh</item>
 			
 <item 
-            name="THAMER-PANEL-IPK"
-            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
-            ask="Install THAMER-PANEL ?">wget -q "--no-check-certificate" 
-https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-IPK-DB.sh -O - | /bin/sh</item>
+            name="THAMER-PANEL"
+            icon="/media/hdd/AJPanel_Backup/icons/pa-2.png"
+            ask="Install THAMER-PANEL ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-IPK-DB.sh -O - | /bin/sh</item>
 <item 
             name="MagicPanelMax"
             icon="/media/hdd/AJPanel_Backup/icons/pa-2.png"
@@ -2887,8 +2891,16 @@ https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-
             name="UltraAudio"
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install UltraAudio ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/UltraAudio/refs/heads/main/install.sh -O - | /bin/sh</item>
-
+<item 
+            name="UltraQuran"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install UltraQuran ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/K3bOra/UltraQuran/refs/heads/main/install.sh -O - | /bin/sh</item>
+<item 
+            name="UltraStalker"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install UltraStalker ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/K3bOra/UltraStalker/refs/heads/main/install.sh -O - | /bin/sh</item>			
 			
+					
 
                  </submenu>
     </ajp_menu>
