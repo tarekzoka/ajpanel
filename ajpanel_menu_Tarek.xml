@@ -2902,7 +2902,13 @@ https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-
 <item 
             name="UltraStalker"
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
-            ask="Install UltraStalker ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/K3bOra/UltraStalker/refs/heads/main/install.sh -O - | /bin/sh</item>			
+            ask="Install UltraStalker ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/K3bOra/UltraStalker/refs/heads/main/install.sh -O - | /bin/sh</item>
+
+<item 
+            name="THAMER-EPGE-ASHRY"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install THAMER-EPGE-ASHRY ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-EPGE-ASHRY/refs/heads/main/IPK-DB.sh	 -O - | /bin/sh</ite
+		
 			
 					
 
