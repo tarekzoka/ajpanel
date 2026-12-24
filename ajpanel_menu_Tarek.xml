@@ -2911,11 +2911,8 @@ https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-
 <item 
             name="THAMER-EPGE-ASHRY"
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
-            ask="Install THAMER-EPGE-ASHRY ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-EPGE-ASHRY/refs/heads/main/IPK-DB.sh	 -O - | /bin/sh</ite
-		
+            ask="Install THAMER-EPGE-ASHRY ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-EPGE-ASHRY/refs/heads/main/IPK-DB.sh	 -O - | /bin/sh</item>
 			
-					
-
                  </submenu>
     </ajp_menu>
 
