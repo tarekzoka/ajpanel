@@ -439,7 +439,11 @@
             name="Quran-iptv"
             icon="/media/hdd/AJPanel_Backup/icons/Quran.png"
             ask="Install Quran-iptv ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarekzoka/channels/main/channel-Quran-iptv.sh -O - | /bin/sh</item>
-			
+			<item 
+            name="IPAudioPRO-V2.5"
+            icon="/media/hdd/AJPanel_Backup/icons/IpAudioPro.png"
+            ask="Install IPAudioPRO-V2.5 ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/IPAudioPRO-V2.5/refs/heads/main/IPK-DB.sh -O - | /bin/sh</item>
+						
 			<item
             name="IPAudioPro-Releases-zakria"
             icon="/media/hdd/AJPanel_Backup/icons/IpAudioPro.png"
@@ -2787,7 +2791,7 @@ https://raw.githubusercontent.com/tarekzoka/GT-IPTV-PlayerPro/refs/heads/main/GT
 <item 
             name="akwam-Arabseed"
             icon="/media/hdd/AJPanel_Backup/icons/vav.png"
-            ask="Install akwam-arabsed-mystrem ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/akwam-arabsed-mysream/refs/heads/main/MyStreamerInstal.sh -O - | /bin/sh</item>
+            ask="Install akwam-arabsed-mystrem ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/akwam-arabsed-kansa/refs/heads/main/akwam-absed-kansa.sh -O - | /bin/sh</item>
 
 <item 
             name="kanasastream-watch"
