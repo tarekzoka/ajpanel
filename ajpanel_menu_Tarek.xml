@@ -59,7 +59,7 @@
 	<item 
             name="YASSIN7"
             icon="/media/hdd/AJPanel_Backup/icons/atv.png"
-            ask="Install YASSIN7 ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/islam-2412/YASSIN7/refs/heads/main/fury/installer.sh -O - | /bin/sh -O - | /bin/sh -O - | /bin/sh</item>		
+            ask="Install YASSIN7 ?">wget -q --no-check-certificate https://raw.githubusercontent.com/islam-2412/YASSIN7/refs/heads/main/fury/installer.sh -O - | /bin/sh</item>		
 			
 
 <item 
@@ -2912,6 +2912,28 @@ https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-
             name="THAMER-EPGE-ASHRY"
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install THAMER-EPGE-ASHRY ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-EPGE-ASHRY/refs/heads/main/IPK-DB.sh	 -O - | /bin/sh</item>
+			
+			
+<item 
+            name="REMOT-CONTROL-ghassan"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install REMOT-CONTROL-ghassan ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/REMOT-CONTROL-ghassan/refs/heads/main/IPK-DB.sh	 -O - | /bin/sh</item>
+			
+			
+			<item 
+            name="online4tech-web-control"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install online4tech-web-control ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/online4tech-web-control/refs/heads/main/IPK-DB.sh	 -O - | /bin/sh</item>
+			<item 
+            name="web-control-furylink"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install web-control-furylink ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/web-control-furylink/refs/heads/main/IPK-DB.sh	 -O - | /bin/sh</item>
+			
+			<item 
+            name="audioshift"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install audioshift ?">wget -q "--no-check-certificate" https://xfayez95.github.io/audioshift/installer.sh | sh -O - | /bin/sh</item>
+
 			
                  </submenu>
     </ajp_menu>
