@@ -2951,10 +2951,9 @@ https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-
             ask="Install SimplyTranslate ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/SimplyTranslate/refs/heads/main/SimplyTranslate.sh | sh -O - | /bin/sh</item>
 
 			<item 
-            name="CINEMA-ALL"
+            name="simplysports"
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
-            ask="Install CINEMA-ALL ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/CINEMA-ALL/refs/heads/main/IPK-DB.sh | sh -O - | /bin/sh</item>
-			
+            ask="Install simplysports ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/simplysports/refs/heads/main/simplysports.sh | sh -O - | /bin/sh</item>
 			
 			
                  </submenu>
