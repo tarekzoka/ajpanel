@@ -2913,6 +2913,12 @@ https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install THAMER-EPGE-ASHRY ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/THAMER-EPGE-ASHRY/refs/heads/main/IPK-DB.sh	 -O - | /bin/sh</item>
 			
+			<item 
+            name="epg-pro-mizouh1984"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install epg-pro-mizouh1984 ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/mizouh1984/epg-pro-mizouh1984/refs/heads/main/installer.sh	 -O - | /bin/sh</item>
+						
+			
 			
 <item 
             name="REMOT-CONTROL-ghassan"
@@ -2944,6 +2950,10 @@ https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-
             icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
             ask="Install SimplyTranslate ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/SimplyTranslate/refs/heads/main/SimplyTranslate.sh | sh -O - | /bin/sh</item>
 
+			<item 
+            name="CINEMA-ALL"
+            icon="/media/hdd/AJPanel_Backup/icons/tmdb.png"
+            ask="Install CINEMA-ALL ?">wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/CINEMA-ALL/refs/heads/main/IPK-DB.sh | sh -O - | /bin/sh</item>
 			
 			
 			
